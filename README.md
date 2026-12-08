@@ -84,21 +84,23 @@ Example:
 
 ---
 
+
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=aroobacodes23&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=E2E8F0&include_all_commits=true" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=aroobacodes23&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=E2E8F0&include_all_commits=true" alt="GitHub Stats" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aroobacodes23&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=E2E8F0" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=aroobacodes23&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=E2E8F0" alt="Top Languages" />
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=aroobacodes23&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=8B5CF6&currStreakLabel=A78BFA" />
+<img width="75%" src="https://streak-stats.demolab.com?user=aroobacodes23&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=8B5CF6&currStreakLabel=A78BFA" alt="GitHub Streak" />
 
 </div>
 
 ---
+
 
 ## 🐍 Contribution Snake
 
